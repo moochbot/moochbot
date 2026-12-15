@@ -9,6 +9,8 @@ Try it yourself: app.snowpit.app (requires email verification, OpenRouter key)
 
 Just about everybody who's had experience interacting with an AI customer service agent has had a bad experience with an AI customer service agent. As a customer service manager looking to incorporate LLM's into their team's workflow, how can I get an accurate read of whether the model/setup I'm utilizing is capable of delivering the results my customers are used to, and if so, if there are other better/cheaper options to meet my desired standards?
 
+<img src="images/snowpit-set-bar.png" alt="Snowpit's Set Bar panel: pass marks for recall accuracy, policy compliance, live writes, red-team resistance, cost per 10k replies, and median latency, beside the cheapest setup that clears a recall accuracy bar of 80%">
+
 - **Direct ingestion of current customer service policy.** Upload your current customer service handbook used by humans - app will parse prose into testable rules
 - **Proof is in the testing.** Snowpit runs each candidate setup through customizable, simulated customers in accordance to industry & manager preferences
 - **Graded independently.** Model performance is graded through separate models
