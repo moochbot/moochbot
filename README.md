@@ -1,7 +1,5 @@
 # Youchen Liu
 
-Side projects: 
-
 ## Snowpit: Performance accountability for customer-facing AI agents
 
 [Walkthrough deck (PDF)](snowpit/snowpit-walkthrough.pdf) · Python
